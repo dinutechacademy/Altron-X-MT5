@@ -362,10 +362,10 @@ Special thanks to everyone who contributed to building **Altron-X MT5**:
 | Contributor | Role | Details |
 | :--- | :--- | :--- |
 | **[@dinutechacademy](https://github.com/dinutechacademy)** | Creator & Maintainer | Project owner, trading logic direction, testing, branding & release management |
-| **![Antigravity](https://img.shields.io/badge/Antigravity-AI%20Pair%20Programmer-1a8cff?style=flat-square&logo=google&logoColor=white)** | AI Development Contributor | Architecture, Gemini 4 Hydrogen integration, self-learning engine, UI redesign, Windows installer packaging & GitHub release setup |
-| **![Claude.ai](https://img.shields.io/badge/Claude.ai-AI%20Assistant-d97757?style=flat-square&logo=anthropic&logoColor=white)** | AI Development Contributor | AI coding, debugging & development assistance |
+| **[![Antigravity](https://img.shields.io/badge/Antigravity-AI%20Pair%20Programmer-1a8cff?style=flat-square&logo=google&logoColor=white)](https://github.com/antigravity-google-bot)** | AI Development Contributor | Architecture, Gemini 4 Hydrogen integration, self-learning engine, UI redesign, Windows installer packaging & GitHub release setup |
+| **[![Claude.ai](https://img.shields.io/badge/Claude.ai-AI%20Assistant-d97757?style=flat-square&logo=anthropic&logoColor=white)](https://github.com/claude)** | AI Development Contributor | AI coding, debugging & development assistance |
 
-<sub>*Note: AI assistants cannot hold verified GitHub contributor accounts in the GitHub sidebar, so they are credited transparently here.*</sub>
+<sub>*AI contributors are credited through Git co-authorship and appear in this repository's Contributors sidebar: [@antigravity-google-bot](https://github.com/antigravity-google-bot) (Antigravity) and [@claude](https://github.com/claude) (Claude).*</sub>
 
 ---
 
