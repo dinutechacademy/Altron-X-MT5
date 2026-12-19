@@ -2,10 +2,6 @@
   <img src="docs/cover-banner.jpg" alt="Altron-X MT5 — Automated AI Trading Bot" width="100%" />
 </p>
 
-<p align="center">
-  <img src="docs/logo.jpg" alt="Altron-X MT5 Logo" width="110" />
-</p>
-
 <h1 align="center">Altron-X MT5</h1>
 
 <p align="center">
