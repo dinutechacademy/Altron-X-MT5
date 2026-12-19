@@ -2,6 +2,10 @@
   <img src="docs/cover-banner.jpg" alt="Altron-X MT5 — Automated AI Trading Bot" width="100%" />
 </p>
 
+<p align="center">
+  <img src="docs/logo.jpg" alt="Altron-X MT5 Logo" width="110" />
+</p>
+
 <h1 align="center">Altron-X MT5</h1>
 
 <p align="center">
@@ -37,6 +41,7 @@
 - [Data Storage & Privacy](#data-storage--privacy)
 - [Troubleshooting & FAQ](#troubleshooting--faq)
 - [Building from Source (Optional)](#building-from-source-optional)
+- [Contributors & Credits](#contributors--credits)
 - [Disclaimer](#disclaimer)
 
 ---
@@ -351,6 +356,20 @@ powershell -ExecutionPolicy Bypass -File .\installer\build_installer.ps1
 ```
 
 The compiled installer is output to `release\Altron-X-MT5-Setup-v2.0.0.exe`.
+
+---
+
+## Contributors & Credits
+
+Special thanks to everyone who contributed to building **Altron-X MT5**:
+
+| Contributor | Role | Details |
+| :--- | :--- | :--- |
+| **[@dinutechacademy](https://github.com/dinutechacademy)** | Creator & Maintainer | Project owner, trading logic direction, testing, branding & release management |
+| **![Antigravity](https://img.shields.io/badge/Antigravity-AI%20Pair%20Programmer-1a8cff?style=flat-square&logo=google&logoColor=white)** | AI Development Contributor | Architecture, Gemini 4 Hydrogen integration, self-learning engine, UI redesign, Windows installer packaging & GitHub release setup |
+| **![Claude.ai](https://img.shields.io/badge/Claude.ai-AI%20Assistant-d97757?style=flat-square&logo=anthropic&logoColor=white)** | AI Development Contributor | AI coding, debugging & development assistance |
+
+<sub>*Note: AI assistants cannot hold verified GitHub contributor accounts in the GitHub sidebar, so they are credited transparently here.*</sub>
 
 ---
 
